@@ -1,0 +1,23 @@
+John Doe
+Software Engineer
+john.doe@email.com | +1 555-0100 | https://linkedin.com/in/johndoe
+
+Summary
+Passionate Software Engineer with 4 years of experience building scalable backend services.
+
+Skills
+Languages: Python, Java, SQL
+Frameworks: FastAPI, Django
+Tools: Docker, Git, PostgreSQL, AWS
+
+Experience
+Software Engineer | Tech Corp
+Jan 2020 - Present
+- Developed RESTful APIs using Python and FastAPI
+- Containerized applications using Docker
+- Optimized SQL queries resulting in 30% performance improvement
+
+Education
+B.Tech in Computer Science
+University of Technology | 2015 - 2019
+CGPA: 3.8/4.0
